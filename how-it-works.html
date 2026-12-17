@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How it works | TutorNote AI</title>
+  <meta name="description" content="Four steps from lesson notes to an approved parent report, with automatic checks along the way.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Hidden until focused: lets keyboard users jump past the menu -->
+  <a class="skip-link visually-hidden-focusable" href="#main-content">Skip to main content</a>
+
+  <nav class="navbar navbar-expand-lg site-nav" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.png" alt="" width="40" height="40">TutorNote AI
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="main-menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="how-it-works.html">How it works</a></li>
+          <li class="nav-item"><a class="nav-link" href="sample-report.html">Sample report</a></li>
+          <li class="nav-item"><a class="nav-link" href="faq-contact.html">FAQ and contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content" tabindex="-1">
+    <header class="page-intro">
+      <div class="container">
+        <h1>Four steps, and the tutor has the last word</h1>
+        <p class="lead-text mb-0">The AI writes a draft. The tutor decides what a parent reads. These screens are from the prototype in demo mode, with a fictional student.</p>
+      </div>
+    </header>
+
+    <!-- Ordered list, because the steps happen in sequence -->
+    <ol class="container list-unstyled mb-0">
+      <!-- order-lg-* swaps the columns on large screens only -->
+      <li class="step">
+        <div class="row align-items-center gy-5 gx-lg-5">
+          <div class="col-lg-5">
+            <p class="step-number">1</p>
+            <h2>Type your lesson notes</h2>
+            <p>Rough notes are fine. The student's weak topics, strong topics and recent scores sit beside the box, so you don't have to look them up.</p>
+          </div>
+          <div class="col-lg-7">
+            <img class="screenshot" src="images/step-1-notes.png" alt="Tutor workspace with rough lesson notes typed in and the student record alongside" width="1000" height="590">
+          </div>
+        </div>
+      </li>
+
+      <li class="step">
+        <div class="row align-items-center gy-5 gx-lg-5">
+          <div class="col-lg-5 order-lg-2">
+            <p class="step-number">2</p>
+            <h2>Get a draft, without sending the name</h2>
+            <p>The student's name is replaced with [STUDENT] before anything goes to the AI, and put back afterwards. You can open the privacy check to see exactly what was sent.</p>
+          </div>
+          <div class="col-lg-7 order-lg-1">
+            <img class="screenshot" src="images/step-2-draft.png" alt="Privacy check panel showing the text sent to the AI, with the name replaced by [STUDENT]" width="1000" height="890">
+          </div>
+        </div>
+      </li>
+
+      <li class="step">
+        <div class="row align-items-center gy-5 gx-lg-5">
+          <div class="col-lg-5">
+            <p class="step-number">3</p>
+            <h2>Check and edit</h2>
+            <p>Automatic checks run first. Then you edit the summary, strengths, areas to improve and next steps, and check each practice question and its answer.</p>
+          </div>
+          <div class="col-lg-7">
+            <img class="screenshot" src="images/step-3-checks.png" alt="Automatic checks result above editable boxes for each part of the report" width="1000" height="730">
+          </div>
+        </div>
+      </li>
+
+      <li class="step">
+        <div class="row align-items-center gy-5 gx-lg-5">
+          <div class="col-lg-5 order-lg-2">
+            <p class="step-number">4</p>
+            <h2>Approve or reject</h2>
+            <p>You confirm that you have read the report and checked every answer. Only then does it appear in the parent's view.</p>
+          </div>
+          <div class="col-lg-7 order-lg-1">
+            <img class="screenshot" src="images/step-4-approve.png" alt="Both confirmation boxes ticked and a message that the report is approved" width="1000" height="265">
+          </div>
+        </div>
+      </li>
+    </ol>
+
+    <section class="section section-wash" id="checks">
+      <div class="container">
+        <h2>What the automatic checks look for</h2>
+        <p class="lead-text">Some problems block approval until they are fixed. Others ask the tutor to take a closer look.</p>
+        <div class="table-responsive">
+          <table class="table bg-white align-middle">
+            <caption class="visually-hidden">Automatic checks, what each one catches, and whether it blocks or warns</caption>
+            <thead>
+              <tr>
+                <th scope="col">Check</th>
+                <th scope="col">What it catches</th>
+                <th scope="col">Result</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Personal data</th>
+                <td>NRIC numbers, phone numbers and email addresses</td>
+                <td><span class="badge text-bg-danger">Blocks</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Wrong student</th>
+                <td>Another student's name in the draft</td>
+                <td><span class="badge text-bg-danger">Blocks</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Tone</th>
+                <td>Labels such as "lazy" or "weak student"</td>
+                <td><span class="badge text-bg-danger">Blocks</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Scores</th>
+                <td>A score that isn't in the record or the notes</td>
+                <td><span class="badge text-bg-danger">Blocks</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Missing answer</th>
+                <td>A practice question with no answer to check</td>
+                <td><span class="badge text-bg-danger">Blocks</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Question topic</th>
+                <td>A practice question that isn't on a weak topic</td>
+                <td><span class="badge text-bg-warning">Warns</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Missing information</th>
+                <td>Something the AI needed but the notes didn't say</td>
+                <td><span class="badge text-bg-warning">Warns</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The checks don't confirm that a maths answer is correct. The tutor does that before approving.</p>
+        <a class="btn btn-primary" href="sample-report.html">Read a sample report</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-lg-row justify-content-between gap-3">
+      <p class="mb-0">TutorNote AI is a student project by Edward. It is a prototype, not a commercial service.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="sample-report.html">Sample report</a></li>
+          <li><a href="faq-contact.html">FAQ and contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>

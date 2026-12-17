@@ -1,0 +1,331 @@
+/* TutorNote AI - my website styles */
+
+/* My fonts */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("../fonts/bricolage-grotesque-latin-wght-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("../fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("../fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2");
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: "Kalam";
+  src: url("../fonts/kalam-latin-400-normal.woff2") format("woff2");
+}
+
+/* General page styles */
+body {
+  font-family: "Atkinson Hyperlegible", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #2b3152;
+}
+
+h1, h2, h3 {
+  font-family: "Bricolage Grotesque", Arial, sans-serif;
+  color: #1b2350;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 3.2rem;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.3rem;
+}
+
+a {
+  color: #9f1f2e;
+}
+
+.section {
+  padding: 5rem 0;
+}
+
+.section-wash {
+  background-color: #eaf0fb;
+}
+
+.lead-text {
+  max-width: 62ch;
+  font-size: 1.2rem;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.7rem 1.4rem;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background-color: #c42b3c;
+  border-color: #c42b3c;
+}
+
+.btn-primary:hover {
+  background-color: #9f1f2e;
+  border-color: #9f1f2e;
+}
+
+/* Navigation bar */
+.site-nav {
+  background-color: white;
+  border-bottom: 1px solid #b9cbea;
+}
+
+.navbar-brand {
+  font-family: "Bricolage Grotesque", Arial, sans-serif;
+  font-weight: bold;
+  color: #1b2350;
+}
+
+.navbar-brand img {
+  width: 40px;
+  height: 40px;
+  margin-right: 8px;
+}
+
+.site-nav .nav-link {
+  color: #2b3152;
+  padding: 10px 16px;
+}
+
+.site-nav .nav-link.active {
+  color: #9f1f2e;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #1b2350;
+  color: #dfe6f7;
+  padding: 2.5rem 0;
+}
+
+.site-footer a {
+  color: white;
+}
+
+/* Flexbox is used to place the footer links next to each other.
+   The links move to a new line if there is not enough space. */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Home page */
+#hero {
+  background-color: #1b2350;
+  color: #dfe6f7;
+  padding: 5rem 0;
+}
+
+#hero h1 {
+  color: white;
+}
+
+#hero .hero-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Flexbox layout: lesson notes and the report are shown side by side.
+   The report is wider because it has a larger flex value. */
+.notes-to-report {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+
+.notebook {
+  flex: 1 1 320px;
+  background-color: white;
+  background-image:
+    linear-gradient(to right, transparent 2.9rem, #c42b3c 2.9rem, #c42b3c 3.02rem, transparent 3.02rem),
+    repeating-linear-gradient(to bottom, transparent 0, transparent 2.17rem, #b9cbea 2.17rem, #b9cbea 2.25rem);
+  border: 1px solid #b9cbea;
+  padding: 2.25rem 1.25rem 2.25rem 3.75rem;
+}
+
+.notebook p {
+  font-family: "Kalam", cursive;
+  font-size: 1.25rem;
+  line-height: 2.25rem;
+  color: #1b2350;
+  margin: 0;
+}
+
+.report-preview {
+  flex: 2 1 420px;
+  background-color: white;
+  border: 2px solid #1b2350;
+  border-radius: 8px;
+  padding: 2rem;
+}
+
+.audience-card {
+  border: 0;
+  border-top: 5px solid #1b2350;
+  border-radius: 0;
+  height: 100%;
+}
+
+.audience-card.main-user {
+  border-top-color: #c42b3c;
+}
+
+.audience-card .card-body {
+  padding: 1.75rem;
+}
+
+/* How it works page */
+.page-intro {
+  background-color: #eaf0fb;
+  padding: 4rem 0 3.5rem;
+}
+
+.step {
+  padding: 3.5rem 0;
+  border-bottom: 1px solid #b9cbea;
+}
+
+.step:last-child {
+  border-bottom: 0;
+}
+
+.step-number {
+  font-family: "Bricolage Grotesque", Arial, sans-serif;
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #c42b3c;
+  margin-bottom: 0.5rem;
+}
+
+.screenshot {
+  width: 100%;
+  height: auto;
+  border: 1px solid #b9cbea;
+  border-radius: 8px;
+  padding: 8px;
+  background-color: white;
+}
+
+/* Sample report page */
+.report {
+  border: 2px solid #1b2350;
+}
+
+.report .card-header {
+  background-color: #1b2350;
+  color: white;
+  padding: 1.5rem 2rem;
+}
+
+.report .card-header h2 {
+  color: white;
+  margin-bottom: 4px;
+}
+
+.report .card-body {
+  padding: 2rem;
+}
+
+.report li {
+  margin-bottom: 0.5rem;
+}
+
+/* FAQ and contact page */
+.accordion-button {
+  font-weight: bold;
+}
+
+#contact-form {
+  background-color: white;
+  border: 1px solid #b9cbea;
+  border-radius: 8px;
+  padding: 2rem;
+}
+
+.form-control {
+  border-color: #66718f;
+}
+
+#message-preview {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+/* Keyboard focus makes links and buttons easier to see when using a keyboard. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #1b2350;
+  outline-offset: 3px;
+}
+
+/* Tablet and mobile layout */
+@media (max-width: 992px) {
+  h1 {
+    font-size: 2.6rem;
+  }
+
+  .section {
+    padding: 3.5rem 0;
+  }
+
+  #hero {
+    padding: 3rem 0;
+  }
+
+  .notes-to-report {
+    flex-direction: column;
+  }
+
+  .notebook,
+  .report-preview {
+    flex-basis: auto;
+  }
+}
+
+/* Smaller phones */
+@media (max-width: 576px) {
+  h1 {
+    font-size: 2.1rem;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .report-preview,
+  .report .card-header,
+  .report .card-body,
+  #contact-form {
+    padding: 1.25rem;
+  }
+}

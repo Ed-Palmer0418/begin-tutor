@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ and contact | TutorNote AI</title>
+  <meta name="description" content="Answers about privacy, accuracy and the prototype, plus a demo contact form.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Hidden until focused: lets keyboard users jump past the menu -->
+  <a class="skip-link visually-hidden-focusable" href="#main-content">Skip to main content</a>
+
+  <nav class="navbar navbar-expand-lg site-nav" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.png" alt="" width="40" height="40">TutorNote AI
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="main-menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="how-it-works.html">How it works</a></li>
+          <li class="nav-item"><a class="nav-link" href="sample-report.html">Sample report</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="faq-contact.html">FAQ and contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content" tabindex="-1">
+    <header class="page-intro">
+      <div class="container">
+        <h1>Questions tutors and parents ask</h1>
+        <p class="lead-text mb-0">Short answers about privacy, accuracy and what the prototype can do today.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <!-- Bootstrap component: accordion. data-bs-parent keeps one answer open at a time -->
+        <div class="accordion" id="faq">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq-1" aria-expanded="true" aria-controls="faq-1">Can a report reach a parent without a tutor reading it?</button>
+            </h2>
+            <div id="faq-1" class="accordion-collapse collapse show" data-bs-parent="#faq">
+              <div class="accordion-body">No. A report appears in the parent's view only after a tutor ticks both confirmation boxes and approves it.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-2" aria-expanded="false" aria-controls="faq-2">What student information goes to the AI?</button>
+            </h2>
+            <div id="faq-2" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body">The level, subject, weak and strong topics, recent scores and the tutor's notes. The student's name is replaced with [STUDENT] first. Tutors should leave other personal details out of their notes.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-3" aria-expanded="false" aria-controls="faq-3">What if the AI gets something wrong?</button>
+            </h2>
+            <div id="faq-3" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body">Automatic checks catch some mistakes, such as a score that isn't in the record. They can't catch everything, so the tutor reads the whole report and checks every practice answer. <a href="how-it-works.html#checks">See all the checks</a>.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-4" aria-expanded="false" aria-controls="faq-4">Can my centre use it now?</button>
+            </h2>
+            <div id="faq-4" class="accordion-collapse collapse" data-bs-parent="#faq">
+              <div class="accordion-body">Not yet. It is a prototype with three fictional students. It has no logins and does not email parents, so it isn't ready for real student records.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-wash" id="contact">
+      <div class="container">
+        <div class="row gy-5 gx-lg-5">
+          <div class="col-lg-5">
+            <h2>Ask about your centre</h2>
+            <p>Tell us how your tutors write reports today and what takes the most time.</p>
+            <!-- Bootstrap component: alert -->
+            <div class="alert alert-info mb-0">This is a demo form. It shows a preview of your message on this page. Nothing is sent or stored.</div>
+          </div>
+          <div class="col-lg-7">
+            <form id="contact-form" method="post">
+              <p>Please fill in all three fields.</p>
+              <div class="mb-3">
+                <label class="form-label" for="name">Name</label>
+                <input class="form-control" type="text" id="name" name="name" autocomplete="name" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label" for="email">Email</label>
+                <input class="form-control" type="email" id="email" name="email" autocomplete="email" required>
+              </div>
+              <div class="mb-4">
+                <label class="form-label" for="message">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">Preview message</button>
+              <div class="alert alert-success mt-4 mb-0 d-none" id="form-result" role="status" tabindex="-1">
+                <p><strong>Message preview. Nothing was sent.</strong></p>
+                <p class="mb-0" id="message-preview"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-lg-row justify-content-between gap-3">
+      <p class="mb-0">TutorNote AI is a student project by Edward. It is a prototype, not a commercial service.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="sample-report.html">Sample report</a></li>
+          <li><a href="faq-contact.html">FAQ and contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TutorNote AI: parent reports from lesson notes</title>
+  <meta name="description" content="TutorNote AI helps tutors at small tuition centres turn rough lesson notes into parent progress reports.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Hidden until focused: lets keyboard users jump past the menu -->
+  <a class="skip-link visually-hidden-focusable" href="#main-content">Skip to main content</a>
+
+  <!-- Bootstrap component: navbar -->
+  <nav class="navbar navbar-expand-lg site-nav" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.png" alt="" width="40" height="40">TutorNote AI
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-menu" aria-controls="main-menu" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="main-menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="how-it-works.html">How it works</a></li>
+          <li class="nav-item"><a class="nav-link" href="sample-report.html">Sample report</a></li>
+          <li class="nav-item"><a class="nav-link" href="faq-contact.html">FAQ and contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero: Bootstrap grid, two columns on large screens, stacked on small -->
+    <section id="hero">
+      <div class="container">
+        <div class="row align-items-center gy-5 gx-lg-5">
+          <div class="col-lg-6">
+            <h1>Write parent reports from the notes you already take</h1>
+            <p class="lead-text my-4">TutorNote AI is for tutors at small tuition centres. Type your rough lesson notes, get a draft progress report and practice questions, then edit and approve it before any parent sees it.</p>
+            <div class="hero-buttons d-flex flex-wrap gap-3">
+              <a class="btn btn-primary" href="sample-report.html">Read a sample report</a>
+              <a class="btn btn-outline-light" href="how-it-works.html">See how it works</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <!-- AI-generated image: tool and prompt are in README.md -->
+            <img class="hero-image" src="images/hero.png" alt="Smiling tutor typing on a laptop, beside a panel showing a draft parent report with a summary and strengths" width="852" height="800">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem and solution -->
+    <section class="section">
+      <div class="container">
+        <h2>Good notes don't always reach parents</h2>
+        <p class="lead-text">Tutors know exactly where a student is stuck. Turning that into a clear, fair report takes time after class, so parents wait for updates or get one line. TutorNote AI does the first draft.</p>
+
+        <!-- Custom flexbox layout, see .notes-to-report in css/style.css -->
+        <div class="notes-to-report">
+          <article class="notebook">
+            <h3>What the tutor types</h3>
+            <p>Aiden did much better on quiz 2 (18/25). Factorising quadratics is now confident but he still forgets the ± when using the quadratic formula. Trig: mixes up sin and cos when finding the opposite side. Homework handed in on time all month</p>
+          </article>
+          <article class="report-preview">
+            <h3>What the parent reads</h3>
+            <p>Aiden made a clear improvement from Topical Quiz 1 (14/25) to Topical Quiz 2 (18/25). Factorising quadratics is now a confident skill, and homework has been handed in on time all month.</p>
+            <p>We are now focusing on two specific habits: remembering the ± in the quadratic formula, and choosing between sin and cos in trigonometry.</p>
+            <p class="mb-0"><a href="sample-report.html">Read the full report and practice questions</a></p>
+          </article>
+        </div>
+        <p class="small mt-3 mb-0">This is real output from the prototype, approved in testing. Aiden is a fictional student.</p>
+      </div>
+    </section>
+
+    <!-- Bootstrap component: cards, in a Bootstrap grid.
+         Stacked on phones, three equal columns from 768px (md) -->
+    <section class="section section-wash">
+      <div class="container">
+        <h2>Built for tutors, useful to everyone they report to</h2>
+        <div class="row g-4 mt-2">
+          <div class="col-12 col-md-4">
+            <div class="card audience-card main-user">
+              <div class="card-body">
+                <h3 class="card-title">Tutors</h3>
+                <p class="card-text">Start from a draft instead of a blank page. Change any line, check every answer, and reject a draft that misses the point.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="card audience-card">
+              <div class="card-body">
+                <h3 class="card-title">Parents</h3>
+                <p class="card-text">See strengths, areas to work on and next steps in plain language, with practice questions to try at home.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="card audience-card">
+              <div class="card-body">
+                <h3 class="card-title">Centre owners</h3>
+                <p class="card-text">See which drafts were approved or rejected, what the automatic checks flagged, and how much tutors edited.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="row align-items-center gy-5 gx-lg-5">
+          <div class="col-lg-5">
+            <h2>A made-up score stops the report</h2>
+            <p>AI can get facts wrong. Every score in a draft is compared with the student's record and the tutor's notes. If one doesn't match, the tutor cannot approve the report until it is fixed.</p>
+            <p class="mb-0"><a href="how-it-works.html#checks">See all the automatic checks</a></p>
+          </div>
+          <div class="col-lg-7">
+            <img class="screenshot" src="images/blocked-score.png" alt="Approval screen with a red message: Score 24/25 is not in the student record or notes. The approve button is disabled." width="1000" height="310">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-lg-row justify-content-between gap-3">
+      <p class="mb-0">TutorNote AI is a student project by Edward. It is a prototype, not a commercial service.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="sample-report.html">Sample report</a></li>
+          <li><a href="faq-contact.html">FAQ and contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>
